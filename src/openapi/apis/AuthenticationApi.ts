@@ -15,9 +15,9 @@
 
 import * as runtime from '../runtime';
 import type {
-  ApiErrorResponse,
-  AuthenticateInput,
-  AuthenticateResponse,
+    ApiErrorResponse,
+    AuthenticateInput,
+    AuthenticateResponse,
 } from '../models/index';
 import {
     ApiErrorResponseFromJSON,
